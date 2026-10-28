@@ -1,0 +1,2 @@
+import pandas as pd
+pd.read_csv("test.csv").transform({"temperature_c": lambda c: round(c * 9 / 5 + 32, 2), "SampleID": lambda x: x}).rename({"SampleID": "SampleID", "temperature_c": "temperature_f"}, axis=1).to_csv("output.csv", index=False)
