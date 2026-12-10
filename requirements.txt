@@ -115,6 +115,7 @@ threadpoolctl==3.7.0
 tiktoken==0.14.0
 torch==2.14.1+cu126
 torchaudio==2.11.0+cu126
+torchcodec==1.0.0
 torchvision==0.29.1+cu126
 tornado==6.6
 tqdm==4.70.1
