@@ -51,7 +51,7 @@
 Задача|Поени|Решение
 ---|---|---
 [Real Art vs. AI-Generated Art](https://platform.olimpiada-ai.ro/en/problems/35)|$47.59$|[notebook](MLCompete/35/notebook.ipynb)
-[Saving Christmas](https://platform.olimpiada-ai.ro/en/problems/66)
+[Saving Christmas](https://platform.olimpiada-ai.ro/en/problems/66)|$\color{green}100$|[notebook](MLCompete/66/notebook.ipynb)
 [Hotspot](https://judge.nitro-ai.org/competitions/roai-2025/lot-baraj-1/1/view)
 [Notatie Bizantina](https://judge.nitro-ai.org/competitions/roai-2025/onia/2/view)|$84$|[notebook](Nitro%20Judge/roai-2025/onia/2/notebook.ipynb)
 [Sami](https://judge.nitro-ai.org/competitions/decebaltech/decebaltech-ai-challenge/1/view)
