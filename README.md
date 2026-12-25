@@ -55,7 +55,7 @@
 [Hotspot](https://judge.nitro-ai.org/competitions/roai-2025/lot-baraj-1/1/view)
 [Notatie Bizantina](https://judge.nitro-ai.org/competitions/roai-2025/onia/2/view)|$84$|[notebook](Nitro%20Judge/roai-2025/onia/2/notebook.ipynb)
 [Sami](https://judge.nitro-ai.org/competitions/decebaltech/decebaltech-ai-challenge/1/view)
-[Lunar Craters](https://judge.nitro-ai.org/competitions/algolymp/algolymp-preojia-xi-xii/1/view)
+[Lunar Craters](https://judge.nitro-ai.org/competitions/algolymp/algolymp-preojia-xi-xii/1/view)|$\color{green}100$|[notebook](Nitro%20Judge/algolymp/algolymp-preojia-xi-xii/1/notebook.ipynb)
 [Non-Normal Dist](https://github.com/stefanasandei/roai-solved/blob/main/national-contests/poland/2025/phase_2/non-normal-dist.ipynb)
 [Glitch Hunter](https://platform.olimpiada-ai.ro/en/problems/48)
 [Weather](https://github.com/stefanasandei/roai-solved/blob/main/international-contests/ioai/2025/at-home/02-weather.ipynb)
