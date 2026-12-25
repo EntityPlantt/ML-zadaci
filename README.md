@@ -27,7 +27,7 @@
 [Rabbit Exhibition](https://platform.olimpiada-ai.ro/en/problems/51)|$\color{green}100$|[notebook](MLCompete/51/notebook.ipynb)
 [Chem Simulation](https://github.com/stefanasandei/roai-solved/blob/main/international-contests/ioai/2025/mock-contest/02-chem-simulation.ipynb)
 [Memory Trace](https://judge.nitro-ai.org/competitions/gaia/ai-league-i/1/view)|$\color{green}100$|[notebook](Nitro%20Judge/gaia/ai-league-i/1/notebook.ipynb)
-[Planet X](https://judge.nitro-ai.org/competitions/gaia/ai-league-i/2/view)
+[Planet X](https://judge.nitro-ai.org/competitions/gaia/ai-league-i/2/view)|$\color{green}100$|[notebook](Nitro%20Judge/gaia/ai-league-i/2/notebook.ipynb)
 
 ### Natural Language Processing (NLP)
 Задача|Поени|Решение
