@@ -14,7 +14,7 @@
 Задача|Поени|Решение
 ---|---|---
 [Smart Cargo](https://judge.nitro-ai.org/competitions/roai-2025/ojia/1/view)|$\color{green}100$|[notebook](Nitro%20Judge/roai-2025/ojia/1/notebook.ipynb)
-[Cybersecurity AI](https://judge.nitro-ai.org/competitions/cram-school/cram-school-practice/1/view)|$95$|[notebook](Nitro%20Judge/cram-school/cram-school-practice/1/notebook.ipynb)
+[Cybersecurity AI](https://judge.nitro-ai.org/competitions/cram-school/cram-school-practice/1/view)|$\color{green}100$|[notebook](Nitro%20Judge/cram-school/cram-school-practice/1/notebook.ipynb)
 [Transport](https://platform.olimpiada-ai.ro/en/problems/78)|$\color{green}100$|[notebook](MLCompete/78/notebook.ipynb)
 [Antique](https://github.com/stefanasandei/roai-solved/blob/main/international-contests/ioai/2025/on-site/baseline/05-Antique.ipynb)
 [Credit Score](https://judge.nitro-ai.org/competitions/roai-2025/simulare-ojia/2/view)|$\color{green}100$|[notebook](Nitro%20Judge/roai-2025/simulare-ojia/2/notebook.ipynb)
