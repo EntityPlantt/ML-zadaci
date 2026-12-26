@@ -3,3 +3,4 @@
 **/*.joblib
 __pycache__
 images
+catboost_info

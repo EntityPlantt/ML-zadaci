@@ -22,7 +22,7 @@
 [Paintings](https://platform.olimpiada-ai.ro/en/problems/81)|$78.33$|[notebook](MLCompete/81/notebook.ipynb)
 [BAC Under Scrutiny](https://platform.olimpiada-ai.ro/en/problems/85)|$20$|[notebook](MLCompete/85/notebook.ipynb)
 [Pret Casa](https://judge.nitro-ai.org/competitions/roai-2025/simulare-ojia-2/2/view)|$90$|[notebook](Nitro%20Judge/roai-2025/simulare-ojia-2/2/notebook.ipynb)
-[Parkinson](https://platform.olimpiada-ai.ro/en/problems/79)|$92$|[notebook](MLCompete/79/notebook.ipynb)
+[Parkinson](https://platform.olimpiada-ai.ro/en/problems/79)|$\color{green}100$|[notebook](MLCompete/79/notebook.ipynb)
 [Brain Anomaly Detection](https://judge.nitro-ai.org/competitions/cram-school/cram-school-practice/2/view)|$\color{green}100$|[notebook](Nitro%20Judge/cram-school/cram-school-practice/2/notebook.ipynb)
 [Rabbit Exhibition](https://platform.olimpiada-ai.ro/en/problems/51)|$\color{green}100$|[notebook](MLCompete/51/notebook.ipynb)
 [Chem Simulation](https://github.com/stefanasandei/roai-solved/blob/main/international-contests/ioai/2025/mock-contest/02-chem-simulation.ipynb)
