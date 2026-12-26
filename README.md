@@ -38,7 +38,7 @@
 [Toxic](https://judge.nitro-ai.org/competitions/roai-2025/lot-baraj-2/1/view)|$78$|[notebook](Nitro%20Judge/roai-2025/lot-baraj-2/1/notebook.ipynb)
 [Verses Author](https://platform.olimpiada-ai.ro/en/problems/68)|$75$|[notebook](MLCompete/68/notebook.ipynb)
 [Save the Christmas](https://judge.nitro-ai.org/competitions/algolymp/algolymp-winter-contest/2/view)|$30$|[notebook](Nitro%20Judge/algolymp/algolymp-winter-contest/2/notebook.ipynb)
-[Bazarul lui Riki](https://judge.nitro-ai.org/competitions/decebaltech/decebaltech-ai-challenge/2/view)
+[Bazarul lui Riki](https://judge.nitro-ai.org/competitions/decebaltech/decebaltech-ai-challenge/2/view)|$80$|[notebook](Nitro%20Judge/decebaltech/decebaltech-ai-challenge/2/notebook.ipynb)
 [Skeletons](https://judge.nitro-ai.org/competitions/roai-2025/lot-baraj-2/2/view)|$89$|[notebook](Nitro%20Judge/roai-2025/lot-baraj-2/2/notebook.ipynb)
 [Source Extraction](https://github.com/stefanasandei/roai-solved/blob/main/national-contests/poland/2025/phase_2/source_extraction.ipynb)
 [Residency Exam](https://platform.olimpiada-ai.ro/en/problems/43)
