@@ -50,7 +50,7 @@
 ### Computer Vision
 Задача|Поени|Решение
 ---|---|---
-[Real Art vs. AI-Generated Art](https://platform.olimpiada-ai.ro/en/problems/35)|$47.59$|[notebook](MLCompete/35/notebook.ipynb)
+[Real Art vs. AI-Generated Art](https://platform.olimpiada-ai.ro/en/problems/35)|$91.49$|[notebook](MLCompete/35/notebook.ipynb)
 [Saving Christmas](https://platform.olimpiada-ai.ro/en/problems/66)|$\color{green}100$|[notebook](MLCompete/66/notebook.ipynb)
 [Hotspot](https://judge.nitro-ai.org/competitions/roai-2025/lot-baraj-1/1/view)
 [Notatie Bizantina](https://judge.nitro-ai.org/competitions/roai-2025/onia/2/view)|$84$|[notebook](Nitro%20Judge/roai-2025/onia/2/notebook.ipynb)
@@ -63,7 +63,7 @@
 [Haunt Me](https://judge.nitro-ai.org/competitions/nitro/spooky-round-2025/1/view)|$54$|[notebook](Nitro%20Judge/nitro/spooky-round-2025/1/notebook.ipynb)
 [Find the Ducks](https://judge.nitro-ai.org/competitions/nitro-2025/nitro-nlp/3/view)|$70$|[notebook](Nitro%20Judge/nitro-2025/nitro-nlp/3/notebook.ipynb)
 [Face Matching](https://www.kaggle.com/competitions/face-matching-aicc-round-2)
-[Magic of Words](https://platform.olimpiada-ai.ro/en/problems/50)
+[Magic of Words](https://platform.olimpiada-ai.ro/en/problems/50)|$0$|[notebook](MLCompete/50/notebook.ipynb)
 [Cuties Segmentation](https://www.kaggle.com/competitions/neoai-2025)
 [Restroom](https://github.com/stefanasandei/roai-solved/blob/main/international-contests/ioai/2025/on-site/baseline/04-Restroom.ipynb)
 [Pixel](https://github.com/stefanasandei/roai-solved/blob/main/international-contests/ioai/2025/on-site/baseline/06-Pixel.ipynb)
