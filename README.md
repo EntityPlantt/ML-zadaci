@@ -19,7 +19,7 @@
 [Antique](https://github.com/stefanasandei/roai-solved/blob/main/international-contests/ioai/2025/on-site/baseline/05-Antique.ipynb)
 [Credit Score](https://judge.nitro-ai.org/competitions/roai-2025/simulare-ojia/2/view)|$\color{green}100$|[notebook](Nitro%20Judge/roai-2025/simulare-ojia/2/notebook.ipynb)
 [Status Pacient](https://judge.nitro-ai.org/competitions/roai-2025/simulare-ojia-2/1/view)|$80$|[notebook](Nitro%20Judge/roai-2025/simulare-ojia-2/1/notebook.ipynb)
-[Paintings](https://platform.olimpiada-ai.ro/en/problems/81)|$78.33$|[notebook](MLCompete/81/notebook.ipynb)
+[Paintings](https://platform.olimpiada-ai.ro/en/problems/81)|$95.23$|[notebook](MLCompete/81/notebook.ipynb)
 [BAC Under Scrutiny](https://platform.olimpiada-ai.ro/en/problems/85)|$81.92$|[notebook](MLCompete/85/notebook.ipynb)
 [Pret Casa](https://judge.nitro-ai.org/competitions/roai-2025/simulare-ojia-2/2/view)|$90$|[notebook](Nitro%20Judge/roai-2025/simulare-ojia-2/2/notebook.ipynb)
 [Parkinson](https://platform.olimpiada-ai.ro/en/problems/79)|$\color{green}100$|[notebook](MLCompete/79/notebook.ipynb)
