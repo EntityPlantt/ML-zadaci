@@ -73,7 +73,7 @@
 ### Audio
 Задача|Поени|Решение
 ---|---|---
-[Sound of Nature](https://www.kaggle.com/competitions/sound-of-nature-aicc-round-3)
+[Sound of Nature](https://www.kaggle.com/competitions/sound-of-nature-aicc-round-3)|$0.62407\text{ F-1}$|[notebook](Kaggle/sound-of-nature-aicc-round-3/notebook.ipynb)
 [Creepy Pizza](https://judge.nitro-ai.org/competitions/nitro/spooky-round-2025/2/view)
 [Demixing Audio](https://www.kaggle.com/competitions/audio-demixing-aicc-round-2)
 
